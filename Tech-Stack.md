@@ -11,6 +11,8 @@
 - Flask
 - Pymongo
 - Twilio
+- Canvas API
+- OpenAI
 
 # Database
 
