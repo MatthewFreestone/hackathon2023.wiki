@@ -4,6 +4,6 @@
 
 ### Authors: Joshua Byers, Matthew Freestone, Caden Garrett, David Joy
 
-### [Project Name TBD]
+### Plan2Chill
 
-The [Project Name TBD] is a website that automatically schedules your homework so you can plan for a stress-free vacation.
+Plan2Chill is a website that automatically schedules your homework so you can plan for a stress-free vacation.
