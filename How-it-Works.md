@@ -1,6 +1,6 @@
 # Loading Data
 
-We use a cloud-based MongoDB database to store users' course schedules.
+We use a cloud-based MongoDB database to store users' course schedules. We used the Canvas API to initialize this database with our course schedules.
 
 # Generating Schedule
 
