@@ -1,8 +1,10 @@
 # 2023 Hackathon project
 
-## Hackathon: [AU Hacks 2023](https://live.auburnhacks.com/)
+## Hackathon Link: [AU Hacks 2023](https://live.auburnhacks.com/)
 
-### Authors: Joshua Byers, Matthew Freestone, Caden Garrett, David Joy
+### Authors
+
+Joshua Byers, Matthew Freestone, Caden Garrett, David Joy
 
 ### Plan2Chill
 
