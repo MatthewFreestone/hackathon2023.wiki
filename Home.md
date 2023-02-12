@@ -1,4 +1,4 @@
-# 2023 Hackathon project
+# Plan2Chill
 
 ## Hackathon Link: [AU Hacks 2023](https://live.auburnhacks.com/)
 
